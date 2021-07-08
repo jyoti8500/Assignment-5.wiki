@@ -1,3 +1,12 @@
 # How to Publish Your Free Blog On [Wordpress.com](https://wordpress.com/)
-## WordPress is a free platform to create blogs and websites for free. 
+## WordPress is a free and open-source content management system that helps to create blogs and websites. It is a hassle-free & easiest way to create your own domain and publish the content through blogging. [Let's get started.](wordpress.com)
+![wordpress](https://github.com/jyoti8500/Assignment-5/blob/main/Wordpress-plugins.jpg)
+
+## Before getting started you must be clear with the below things
+* Name for the Blog
+* Logo (optional)
+* Decide the top navigation m
+enu
+ 
+
 
