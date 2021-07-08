@@ -13,6 +13,9 @@ You can decide on your logo at a later stage also.
 * Home page display
 * Decide the footer menu 
 
+![footer menu](https://github.com/jyoti8500/Assignment-5/blob/main/footer%20menu.jpg)
+
+
 
  
 
