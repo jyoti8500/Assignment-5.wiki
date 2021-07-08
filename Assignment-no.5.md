@@ -5,8 +5,13 @@
 ## Before getting started you must be clear with the below things
 * Name for the Blog
 * Logo (optional)
-* Decide the top navigation m
-enu
+It is completely optional. You can decide on your logo at a later stage also.
+* Decide the top navigation menu
+
+![menu](https://github.com/jyoti8500/Assignment-5/blob/main/top%20navigation%20menu.jpg)
+* Home page display
+* Decide the footer menu 
+
  
 
 
