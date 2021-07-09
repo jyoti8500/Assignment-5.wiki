@@ -2,13 +2,26 @@
 WordPress is a free and open-source content management system that helps to create blogs and websites. It is a hassle-free & easiest way to create your own domain and publish the content through blogging. [Let's get started.](wordpress.com)
 ![wordpress](https://github.com/jyoti8500/Assignment-5/blob/main/Wordpress-plugins.jpg)
 
-## To publish a free blog, a user need to create the account on [Wordpress.com](https://wordpress.com/).
-Follow below steps to create your account.
+## Table of content
+
+[Create your account](#Create-your-account)
+
+[Choose a domain](#Choose-a-domain)
+
+[Site setup Menu](#Site-setup-Menu)
+
+[launch your site](#launch-your-site)
+
+[Create your first Blog](#Create-your-first-Blog)
+
+## Create your account
+* To publish a free blog, a user need to create the account on [Wordpress.com](https://wordpress.com/).
+Follow below steps :
 * Go to [wordpress.com](wordpress.com) > Click on start your website 
 * Fill your credentials > click on create your account
 ![step 3](https://github.com/jyoti8500/Assignment-5/blob/main/step%203.jpg)
 
-* Choose a domain 
+## Choose a domain
 
 WordPress also allows to create your own domain with annual paid plans.[View plan.](https://wordpress.com/plans)
 
@@ -82,9 +95,25 @@ However, to launch a free website user have to click on **start with the free si
 
 ![free site](https://github.com/jyoti8500/Assignment-5/blob/main/START%20WITH%20FREE%20SITE.jpg)
 
-* After completing above steps, you have finally launched your site ! 
+* After completing above steps, you have finally launched your site !
+You can share your site or blog link over your other social media plat forms, to your friends and family and to your clients.
 
 ![SITE LAUNCHED](https://github.com/jyoti8500/Assignment-5/blob/main/SITE%20LAUNCHED.jpg)
+
+## Create your first Blog
+After launching the site, your services, your products and your blogs are visible to the audience. To create your blog
+* Go to **My Home** 
+* Find the list of **quick links** on the right side of the screen
+* Click on **Write blog post**
+* Start writing your ideas
+Add Title > chose block for the body
+* Add related tags of the topic
+* And, publish it.
+* Share the link of your blog post to drive more audience to your blog.
+
+
+ 
+
 
 
 
