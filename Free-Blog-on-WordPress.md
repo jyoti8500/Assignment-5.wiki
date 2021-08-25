@@ -15,7 +15,7 @@ WordPress is a free and open-source content management system that helps to crea
 [Create your first Blog](#Create-your-first-Blog)
 
 ## Create your account
-* To publish a free blog, a user need to create the account on [Wordpress.com](https://wordpress.com/).
+* To publish a free blog, a user needs to create an account on [Wordpress.com](https://wordpress.com/).
 Follow below steps :
 * Go to [wordpress.com](wordpress.com) > click on start your website 
 * Fill your credentials > click on create your account
@@ -23,24 +23,24 @@ Follow below steps :
 
 ## Choose a domain
 
-After creating an account, choose the address for you for your site. Free wordpress domains ends with **wordpress.com**. 
-It also allows to create your own domain with annual paid plans.[View plan.](https://wordpress.com/plans)
+After creating an account, choose the address for your site. Free WordPress domains end with **wordpress.com**. 
+It also allows creating your own domain with annual paid plans.[View plan.](https://wordpress.com/plans)
 
-However, if the user wants to get started with free one, click on the free domain suggested in the lists. Check below picture for your reference. 
+However, if the user wants to get started with a free one, click on the free domain suggested in the lists. Check the below picture for your reference. 
 
 ![STEP 4](https://github.com/jyoti8500/Assignment-5/blob/main/step%204.jpg)
 
-* After Selecting the free domain, WordPress will ask to **choose a plan**. However, to create a free one click on **start with the free website**.
+* After Selecting the free domain, WordPress will ask to **choose a plan**. However, to create a free one-click on **start with the free website**.
 
 ![step 5](https://github.com/jyoti8500/Assignment-5/blob/main/step%205.jpg)
 
 * Once you start with the free site, WordPress will direct you to the **My Home**.
-At right hand side you can see site setup lists. Complete these six steps and get started with your first free blog.
+On the right-hand side, you can see site setup lists. Complete these six steps and get started with your first free blog.
 
 ![6](https://github.com/jyoti8500/Assignment-5/blob/main/step%206.jpg)
 
 ## Site setup menu
-Without completing the site setup, user cannot run their blog or website effectively. Follow below steps to complete the site setup.
+Without completing the site setup, user cannot run their blog or website effectively. Follow the below steps to complete the site setup.
 
 |Sr. No|Site setup list|
 ---|---|
@@ -51,15 +51,15 @@ Without completing the site setup, user cannot run their blog or website effecti
 |5|Get the WordPress app (optional)|
 |6|Launch your site|
 
-After completing the first three steps from above list, to edit the **menu site** follow below steps
+After completing the first three steps from the above list, to edit the **menu site** follow the below steps
 
 ## Edit Menu Site
-Menu site are the pages you want to keep in the front of your Home page. So that the navigation through the site gets easy. 
+Menu sites are the pages you want to keep in the front of your Home page. So that the navigation through the site gets easy. 
 
 ![menu](https://github.com/jyoti8500/markdown-practice/blob/main/menu%20site.jpg)
 
 * To edit the menu site
-Go to pages > Add new pages according to your preference.Check below picture for better understanding.
+Go to pages > Add new pages according to your preference. Check the below picture for a better understanding.
 
 ![page](https://github.com/jyoti8500/Assignment-5/blob/main/step%2014.jpg)
 
@@ -72,11 +72,11 @@ If you do not require any page you can also delete it by following these steps
 
 ![ADD](https://github.com/jyoti8500/Assignment-5/blob/main/step%2015%20ADD%20A%20PAGE.jpg)
 
-* Now you can see your added pages under published ones. See picture below for easy reference.
+* Now you can see your added pages under published ones. See the picture below for easy reference.
 
 ![added pages](https://github.com/jyoti8500/Assignment-5/blob/main/step%2015%20AFTER%20ADDING%20PAGES.jpg) 
 
-* To set these pages shown on the top of home page menu
+* To set these pages shown on the top of the home page menu
 
 Go to Appearance > select **Menu** > click on **Primary** > click **Add items** and add your desired page to the menu.
 
@@ -84,7 +84,7 @@ Go to Appearance > select **Menu** > click on **Primary** > click **Add items** 
 
 ## Launch your site
 
-To make your site visible to the audience, after completing the five steps of menu edit, last step is launching the site.
+To make your site visible to the audience, after completing the five steps of menu edit, the last step is launching the site.
  
 Click on **Launch your site** 
 
@@ -96,19 +96,19 @@ Click on **Launch your site**
 
 * **Start with the free site*** 
 
-It will show up the monthly and yearly plans for personal, premium, business and eCommerce site with more features.[View plan.](https://wordpress.com/plans)
-However, to launch a free website user have to click on **start with the free site**
+It will show up the monthly and yearly plans for personal, premium, business, and eCommerce sites with more features.[View plan.](https://wordpress.com/plans)
+However, to launch a free website users have to click on **start with the free site**
 
 ![free site](https://github.com/jyoti8500/Assignment-5/blob/main/START%20WITH%20FREE%20SITE.jpg)
 
-* After completing above steps, you have finally launched your site !
+* After completing the above steps, you have finally launched your site!
 
-You can share your site or blog link over your other social media platforms, to your friends and family and to your clients.
+You can share your site or blog link over your other social media platforms, to your friends and family, and to your clients.
 
 ![SITE LAUNCHED](https://github.com/jyoti8500/Assignment-5/blob/main/SITE%20LAUNCHED.jpg)
 
 ## Create your first Blog
-After launching the site, your services, your products and your blogs are visible to the audience. To create your first blog post
+After launching the site, your services, your products, and your blogs are visible to the audience. To create your first blog post
 * Go to **My Home** 
 * Find the list of **quick links** on the right side of the screen
 * Click on **Write blog post**
@@ -125,7 +125,7 @@ Add Title > chose block for the body
 * Share the link of your blog post to drive more audience to your blog.
 
 
-### Hope this step by step tutorial will benefit all the beginners to get started with their blog & website.
+### Hope this step-by-step tutorial will benefit all the beginners to get started with their blog & website.
 
 
 
